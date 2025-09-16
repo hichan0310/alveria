@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8499214493741258883
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6640889862685064363}
+  - component: {fileID: 5115262560898121966}
+  m_Layer: 0
+  m_Name: AbyssFlow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6640889862685064363
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8499214493741258883}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5115262560898121966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8499214493741258883}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 632a4cad0d5e4e29bff0e93724279612, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  chargeEffect: {fileID: 349675948383584049, guid: a1ebf5b6dc506344496d9aa2eff8a7d2, type: 3}
+  stormEffect: {fileID: 1868159943091090577, guid: 3c2f35b197187f643bc89bc8dbbe7e45, type: 3}
+  boomEffect: {fileID: 8071610435743177942, guid: 5da0e678d50a2a94ba1d796f55cfcae7, type: 3}
+  pullOnceEffect: {fileID: 6794429916742717258, guid: 32645a16563b6f94c99dddc568eca984, type: 3}
+  abyssBullet: {fileID: 1474516126464825257, guid: 01b8aed1d87484f409b921dbcb68e56b, type: 3}

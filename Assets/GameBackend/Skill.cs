@@ -1,0 +1,46 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using GameBackend.Buffs;
+using GameBackend.Events;
+using GameBackend.Status;
+using GameFrontEnd.Objects;
+using Unity.VisualScripting;
+using UnityEngine;
+
+namespace GameBackend
+{
+    public interface ISkill : IEntityEventListener
+    {
+        public string skillName { get; }
+        public string description { get; }
+        public bool active { get; }
+        public float timeleft { get; set; }
+        public void execute();
+    }
+
+    public abstract class Skill : MonoBehaviour, ISkill
+    {
+        protected PlayerObjectMagic player;
+        public abstract void eventActive<T>(T eventArgs) where T : EventArgs;
+
+        public void registrarTarget(Entity target, object args=null)
+        {
+            if(target is PlayerObjectMagic player)
+                this.player = player;
+            this.player.addListener(this);
+        }
+
+        public void removeSelf()
+        {
+            player.removeListener(this);
+        }
+
+        public abstract void update(float deltaTime, Entity entity);
+        
+        public abstract string skillName { get; }
+        public abstract string description { get; }
+        public abstract bool active { get; }
+        public abstract float timeleft { get; set; }
+        public abstract void execute();
+    }
+}
